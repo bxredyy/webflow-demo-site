@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m http.server 8000)",
+      "Bash(curl -s -o NUL -w \"%{http_code}\" http://localhost:8000/)",
+      "Bash(curl -s \"https://cdn.prod.website-files.com/65f44076d485843526432d17/65f45f87e68310dc9fc60e4e_logo-letter_01.svg\")",
+      "Bash(awk 'NR==547,NR==558' index.html)",
+      "Bash(awk 'NR==6305' index.html)",
+      "Bash(ls -la .. | head -20)",
+      "WebFetch(domain:www.facebook.com)"
+    ]
+  }
+}
